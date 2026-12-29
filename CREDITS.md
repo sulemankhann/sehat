@@ -27,7 +27,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-- Food photos, made smaller:
+- Food photos, made smaller, some cropped:
 
 | Photo | Title | Author | Licence |
 |---|---|---|---|
@@ -77,7 +77,7 @@ SOFTWARE.
 | sabzi | [Punjabi Sarsoon Ka Saag.JPG](https://commons.wikimedia.org/wiki/File:Punjabi_Sarsoon_Ka_Saag.JPG) | Miansari66 | Public domain |
 | salad | [سالاد شیرازی.jpg](https://commons.wikimedia.org/wiki/File:%D8%B3%D8%A7%D9%84%D8%A7%D8%AF_%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2%DB%8C.jpg) | Mohsenmosayebnejad | CC BY-SA 4.0 |
 | salan | [Taj Mahal - Lamb Curry Madras.jpg](https://commons.wikimedia.org/wiki/File:Taj_Mahal_-_Lamb_Curry_Madras.jpg) | Francesc Fort | CC BY-SA 4.0 |
-| salmon | [Dinner with L. salmon, rice, roasted veggies](https://openverse.org/image/3788d2f7-2b4d-4223-8164-7f5fd03c7f67) |  | CC0 |
+| salmon | [Sashimi - Maguro Restaurant, Bangna, Bangkok (44856596864).jpg](https://commons.wikimedia.org/wiki/File:Sashimi_-_Maguro_Restaurant,_Bangna,_Bangkok_(44856596864).jpg) | Vee Satayamas from Bangkok, Thailand | CC BY 2.0 |
 | samosa | [Samosas, snack food at Wikipedia's 16th Birthday celebration in Chittagong (01).jpg](https://commons.wikimedia.org/wiki/File:Samosas,_snack_food_at_Wikipedia%27s_16th_Birthday_celebration_in_Chittagong_(01).jpg) | Moheen Reeyad | CC BY-SA 4.0 |
 | shake | [Strawberry milk shake (cropped).jpg](https://commons.wikimedia.org/wiki/File:Strawberry_milk_shake_(cropped).jpg) | Renee Comet (Photographer) | Public domain |
 | skyr | [Skyr.is með vanillu.jpg](https://commons.wikimedia.org/wiki/File:Skyr.is_me%C3%B0_vanillu.jpg) | Schnee (talk) | CC BY-SA 4.0 |

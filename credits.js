@@ -1,4 +1,4 @@
-/* Photo credits: photo, title, author, licence, page. All photos were made smaller. */
+/* Photo credits: photo, title, author, licence, page. All photos were made smaller, some cropped. */
 const CREDITS=[
 [
 "apple",
@@ -324,10 +324,10 @@ const CREDITS=[
 ],
 [
 "salmon",
-"Dinner with L. salmon, rice, roasted veggies",
-"",
-"CC0",
-"https://openverse.org/image/3788d2f7-2b4d-4223-8164-7f5fd03c7f67"
+"Sashimi - Maguro Restaurant, Bangna, Bangkok (44856596864).jpg",
+"Vee Satayamas from Bangkok, Thailand",
+"CC BY 2.0",
+"https://commons.wikimedia.org/wiki/File:Sashimi_-_Maguro_Restaurant,_Bangna,_Bangkok_(44856596864).jpg"
 ],
 [
 "samosa",

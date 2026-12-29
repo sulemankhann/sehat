@@ -102,7 +102,7 @@ const GROUPS=['Legs','Chest','Back','Shoulders','Biceps','Triceps','Core'],EQUIP
 // Ready workouts: exercise and number of sets.
 const WORK={A:{n:'Lift A',l:[['squat',3],['bench',3],['pulldown',3],['rdl',3],['ohp',2],['curl',2],['pushdown',2],['plank',2]]},
 B:{n:'Lift B',l:[['legpress',3],['incline',3],['row',3],['legcurl',3],['lateral',2],['hammer',2],['dbover',2],['kneeraise',2]]},
-D:{n:'Dumbbell workout',l:[['goblet',3],['dbbench',3],['dbrow',3],['dbrdl',3],['ohp',2],['altcurl',2],['dbover',2]]},
+D:{n:'Dumbbell workout',l:[['goblet',3],['pushup',3],['dbrow',3],['dbrdl',3],['ohp',2],['altcurl',2],['dbover',2]]},
 H:{n:'Home, no equipment',l:[['pushup',3],['bwsquat',3],['bridge',3],['benchdip',2],['plank',3],['mountain',2]]}};
 const CARDIO=[['run','Run-walk outside'],['tread','Run-walk on the treadmill'],['incline','Incline walk, sweaty'],['bike','Bike'],['row','Rower'],['walk','Walk'],['other','Other sport']];
 // Food bank: id | name | one serving | protein g | kcal | group | photo. Estimates. Recipes are below.
@@ -184,3 +184,26 @@ omelette:'3 eggs, onion (pyaaz), tomato (tamatar), capsicum (Shimla mirch), gree
 steakp:'Hüftsteak, about 2 cm thick. Salt, pepper, 1 tsp oil. Air fryer 200 °C: about 6 minutes, turn, 4 more. Rest 5 minutes, slice against the grain. Frozen broccoli goes in 10 minutes earlier.',
 raita:'150 g dahi (or half Skyr for more protein), cucumber (kheera), salt, roasted cumin (zeera).',
 daal:'Half a cup of dry daal makes about 2 bowls. 1 tsp ghee with garlic and cumin (zeera) at the end. Add chicken or eggs: daal alone is not a protein meal.'};
+// Ingredients to buy for one week: id | name | amount | what it is for | shelf | photo.
+const BUY=`chicken|Halal chicken|2 kg|Salan, tikka, roti roll|Butcher and fish|chicken
+keema|Lean halal keema|500 g|Keema with peas (matar)|Butcher and fish|keema
+seelachs|White fish: Alaska-Seelachs, frozen|1 pack|One dinner, 300 g on your plate|Butcher and fish|fish
+salmon|Salmon with skin (Lachsfilet)|500 g|One dinner|Butcher and fish|salmon
+tuna|Tuna in water (Thunfisch in Wasser)|4 cans|When you have no time to cook|Butcher and fish|tuna
+skyr|Skyr, plain (Natur)|3 kg|Daily shake, raita, lassi|Fridge|skyr
+eggs|Eggs|20|Morning, omelette|Fridge|egg
+milk|Milk 1.5%|2 litres|Daily shake|Fridge|milk
+dahi|Dahi (Joghurt mild)|500 g|With dinner|Fridge|raita
+berries|Frozen berries, no sugar|1 kg|Daily shake|Fruit and vegetables|berries
+banana|Bananas|7|Daily shake|Fruit and vegetables|banana
+apple|Apples or clementines|7|Snack instead of cake|Fruit and vegetables|apple
+masala|Onion, tomato, ginger, garlic|1 week|The masala|Fruit and vegetables|salad
+kheera|Cucumber (kheera), lemon, chilli|1 week|Kachumber, raita, fish|Fruit and vegetables|salad
+herbs|Mint (pudina), coriander (dhania)|1 bunch each|Chutney, on top of salan|Fruit and vegetables|sabzi
+palak|Spinach (palak), peas (matar), frozen|1 bag each|Half of your plate|Fruit and vegetables|sabzi
+atta|Wholemeal flour (Vollkorn)|1 kg|Roti|Dry food|roti
+rice|Basmati rice|1 kg|¾ cup cooked on a rice day|Dry food|rice
+daal|Daal|500 g|With chicken or eggs|Dry food|daal
+oats|Oats (Haferflocken)|500 g|Skyr bowl|Dry food|oats
+oil|Rapeseed oil (Rapsöl)|1 bottle|1 measured tablespoon per dish|Dry food|oil
+whey|Whey protein, halal|1 bag|Only on days short of protein|Dry food|whey`.split('\n').map(l=>{const[id,n,q,w,g,img]=l.split('|');return{id,n,q,w,g,img}});
